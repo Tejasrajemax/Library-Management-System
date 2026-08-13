@@ -1,0 +1,17 @@
+# Java compiled files
+*.class
+
+# Runtime-generated library data
+Student Details/*.txt
+Books Details/*.txt
+Librarian Details/*.txt
+Fine Amount List/*.txt
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
